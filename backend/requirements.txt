@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pymongo
+passlib[bcrypt]
+python-jose[cryptography]
+pydantic
+pydantic-settings
+torch
+transformers
+scikit-learn
+pandas
+numpy
+python-multipart

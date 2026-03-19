@@ -1,0 +1,5 @@
+{
+  "name": "SpamGuard AI",
+  "description": "AI-powered Spam Email Detection Web Application using BERT NLP, FastAPI, React, and MongoDB.",
+  "requestFramePermissions": []
+}
